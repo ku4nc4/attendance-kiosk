@@ -14,7 +14,7 @@ export default function App() {
     case 'kiosk':
       return <KioskHome onSuccess={(k) => { setKid(k); setScreen('success') }} onRegister={() => setScreen('register')} onFixName={(k) => { setKid(k); setScreen('fix-name') }} onAdmin={() => setScreen('admin')} />
     case 'success':
-      return <AttendanceSuccess kid={kid} onDone={() => setScreen('kiosk')} />
+      return <AttendanceSuccess kid={kid} onDone={() => setScreen('kiosk')} onGraduate={() => setScreen('kiosk')} onFixName={(k) => { setKid(k); setScreen('fix-name') }} />
     case 'register':
       return <NewRegistration onComplete={(k) => { setKid(k); setScreen('success') }} onCancel={() => setScreen('kiosk')} />
     case 'fix-name':
